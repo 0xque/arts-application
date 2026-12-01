@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.arts
+*.arts.queue*
+*.fbx
+*.blend
+*.blend1
+.env
+.env.*
+*.pem
+*.key
